@@ -18,3 +18,10 @@ A clean, minimalistic Connect 4 game built with HTML, CSS, and JavaScript.
 - HTML5
 - CSS3
 - JavaScript
+
+## Game Screenshots
+
+<img width="1636" height="983" alt="image" src="https://github.com/user-attachments/assets/62632114-7507-47fd-9df7-3ac371e8b386" />
+
+<img width="1613" height="964" alt="image" src="https://github.com/user-attachments/assets/21fb9ae1-1861-4542-acb9-5d70e779ddce" />
+
